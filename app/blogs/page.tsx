@@ -130,7 +130,7 @@ Understanding movement is step one. Step two is understanding *coordination*. A 
             <span>The Knowledge Hub</span>
           </div>
           
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 text-white tracking-tight leading-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-white tracking-tight leading-tight">
             Chess Insights & <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Analysis</span>
           </h1>
           

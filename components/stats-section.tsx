@@ -151,7 +151,7 @@ export function StatsSection() {
             <span>Proven Results</span>
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6 tracking-tight">
+          <h2 className="text-4xl md:text-4xl font-extrabold text-white mb-6 tracking-tight">
             Our Numbers <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400">Speak Volumes</span>
           </h2>
           

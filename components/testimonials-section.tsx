@@ -69,7 +69,7 @@ export function TestimonialsSection() {
             <span>Community Feedback</span>
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+          <h2 className="text-4xl md:text-4xl font-extrabold text-white tracking-tight">
             Stories from the <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Board</span>
           </h2>
           

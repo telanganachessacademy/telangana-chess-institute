@@ -132,7 +132,7 @@ export default function GalleryPage() {
           <Badge className="mb-6 bg-indigo-500/10 text-indigo-300 border-indigo-500/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-lg">
             Visual Journey
           </Badge>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 text-white tracking-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-white tracking-tight">
             Moments of <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Mastery</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed border-t border-slate-800 pt-6 mt-6">

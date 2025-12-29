@@ -105,7 +105,7 @@ export function EventsPreview() {
               <span>Mark Your Calendars</span>
             </div>
             
-            <h2 className="text-4xl md:text-5xl font-extrabold text-white leading-tight">
+            <h2 className="text-4xl md:text-4xl font-extrabold text-white leading-tight">
               Upcoming <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Battles</span>
             </h2>
             

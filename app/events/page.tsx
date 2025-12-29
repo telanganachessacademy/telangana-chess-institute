@@ -140,7 +140,7 @@ export default function EventsPage() {
           <Badge className="mb-6 bg-blue-900/50 text-blue-300 border-blue-800 px-4 py-1.5 text-sm uppercase tracking-wider">
             Mark Your Calendars
           </Badge>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-white tracking-tight">
+          <h1 className="text-5xl md:text-4xl lg:text-4xl font-bold mb-6 text-white tracking-tight">
             Upcoming <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-orange-400">Battles</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">

@@ -82,7 +82,7 @@ export default function ContactPage() {
           <Badge className="mb-6 bg-blue-500/10 text-blue-300 border-blue-500/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-lg">
             24/7 Support
           </Badge>
-          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 text-white tracking-tight">
+          <h1 className="text-4xl md:text-4xl font-extrabold mb-6 text-white tracking-tight">
             Let's Start a <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Conversation</span>
           </h1>
           <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed border-t border-slate-800 pt-6">

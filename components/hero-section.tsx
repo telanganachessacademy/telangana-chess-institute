@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Play, Users, Trophy, Star, Sparkles, Award, VideoIcon, BellIcon, Phone, ChevronRight } from "lucide-react";
+import { Play, Users, Trophy, Star, Sparkles, Award, VideoIcon, BellIcon, Phone, ChevronRight, Crown } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
@@ -14,16 +14,16 @@ export function HeroSection() {
     "/hero-2.jpg",
     "/hero-3.jpg",
     "/hero-5.jpg",
-    "/hero-6.jpg",
+    "/hero.jpeg",
   ];
 
   const meetingLinks = [
-    { label: "G-Meet", icon: VideoIcon, bg: "bg-amber-500", href: "https://meet.google.com/vjj-cfpx-dav?pli=1" },
-    { label: "START CALL", icon: Play, bg: "bg-[#1a5f5f]", href: "https://meet.jit.si/TelanganaChessAcademy" },
-    { label: "Call Naresh", icon: Play, bg: "bg-indigo-600", href: "https://meet.google.com/wuk-nfie-mgx" },
-    { label: "TCS Meeting", icon: Sparkles, bg: "bg-emerald-600", href: "https://meet.google.com/atu-ziid-ojg" },
-    { label: "BCA Meeting", icon: BellIcon, bg: "bg-violet-600", href: "https://meet.google.com/uux-vyxa-pgq" },
-    { label: "Call Rohith", icon: Phone, bg: "bg-rose-500", href: "https://meet.google.com/mxj-uwyj-vzp" },
+    { label: "G-Meet", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/vjj-cfpx-dav?pli=1" },
+    { label: "START CALL", icon: Play, bg: "from-cyan-500 to-blue-600", href: "https://meet.jit.si/TelanganaChessAcademy" },
+    { label: "Call Naresh", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/wuk-nfie-mgx" },
+    { label: "TCS Meeting", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/atu-ziid-ojg" },
+    { label: "BCA Meeting", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/uux-vyxa-pgq" },
+    { label: "Call Rohith", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/mxj-uwyj-vzp" },
   ];
 
   useEffect(() => {
@@ -48,60 +48,64 @@ export function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
           {/* Left Column: Content */}
-          <div className="lg:col-span-7 space-y-8">
+          <div className="lg:col-span-7 space-y-10">
             
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 backdrop-blur-md text-indigo-300 text-xs font-semibold tracking-wide uppercase">
-              <Star className="w-3.5 h-3.5 fill-indigo-400 text-indigo-400" />
-              <span>Certified FIDE Coaches</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 backdrop-blur-md text-emerald-300 text-xs font-bold tracking-wide uppercase animate-pulse">
+              <Crown className="w-3.5 h-3.5" />
+              <span>Certified FIDE Academy</span>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.1]">
+            <h1 className="text-xl sm:text-4xl md:text-3xl font-black tracking-tight text-white leading-[0.9]">
+              TELANGANA CHESS {" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">
-                Telangana Chess Institute
+                INSTITUTE
               </span>
             </h1>
 
-            {/* SIMPLE PRIMARY BUTTONS */}
+            {/* VIBRANT PRIMARY BUTTONS */}
             <div className="flex flex-wrap gap-4 pt-2">
-              <Button asChild size="lg" className="bg-[#1a5f5f] hover:bg-[#134646] text-white font-bold px-8 h-14 rounded-xl text-lg shadow-sm transition-all">
+              <Button asChild size="lg" className="bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-red-900/20 transition-all hover:scale-105 active:scale-95 border-0">
                 <Link href="https://coaching.telanganachessacademy.com/login" target="_blank">
-                  <Users className="w-5 h-5 mr-2" /> ONLINE COACHING
+                  <Users className="w-6 h-6 mr-2" /> ONLINE COACHING
                 </Link>
               </Button>
 
-              <Button asChild size="lg" className="bg-white hover:bg-slate-100 text-slate-950 font-bold px-8 h-14 rounded-xl text-lg shadow-sm transition-all">
+              <Button asChild size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-emerald-900/20 transition-all hover:scale-105 active:scale-95 border-0">
                 <Link href="https://pages.razorpay.com/pl_RimudLa05GzfHG/view" target="_blank">
-                  <Trophy className="w-5 h-5 mr-2" /> EVENTS & TOURNAMENTS
+                  <Trophy className="w-6 h-6 mr-2" /> EVENTS & TOURNAMENTS
                 </Link>
               </Button>
             </div>
 
-            {/* SIMPLE QUICK ACCESS GRID */}
-            <div className="space-y-3">
-              <p className="text-slate-500 text-[10px] font-bold uppercase tracking-[0.2em] mb-4">Quick Access Links</p>
+            {/* QUICK ACCESS GRID - DIFFERENT COLORS */}
+            <div className="space-y-4">
+              <p className="text-slate-500 text-[10px] font-bold uppercase tracking-[0.3em]">Direct Meeting Portals</p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {meetingLinks.map((link, idx) => (
-                  <Link key={idx} href={link.href} target="_blank" className={`flex items-center gap-2 p-4 ${link.bg} text-white rounded-xl hover:opacity-90 transition-all shadow-sm active:scale-95`}>
-                    <link.icon className="w-4 h-4" />
-                    <span className="font-bold text-xs uppercase tracking-wider">{link.label}</span>
+                  <Link key={idx} href={link.href} target="_blank" className="group">
+                    <div className={`relative overflow-hidden flex items-center gap-3 p-4 bg-gradient-to-br ${link.bg} text-white rounded-2xl transition-all shadow-lg hover:shadow-2xl active:scale-95`}>
+                      <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors" />
+                      <link.icon className="w-5 h-5 relative z-10" />
+                      <span className="font-bold text-xs uppercase tracking-widest relative z-10">{link.label}</span>
+                    </div>
                   </Link>
                 ))}
               </div>
             </div>
 
             {/* Stats Row */}
-            <div className="grid grid-cols-3 divide-x divide-slate-800 border-t border-slate-800 pt-6">
+            <div className="grid grid-cols-3 divide-x divide-slate-800 border-t border-slate-800 pt-8">
               <div className="flex flex-col items-center justify-center text-center px-2">
-                <span className="text-2xl sm:text-3xl font-black text-white">120+</span>
-                <span className="text-xs text-slate-500 uppercase tracking-wide font-medium mt-1">Tournaments</span>
+                <span className="text-3xl sm:text-4xl font-black text-white">120+</span>
+                <span className="text-[10px] text-slate-500 uppercase tracking-[0.2em] font-bold mt-2">Tournaments</span>
               </div>
               <div className="flex flex-col items-center justify-center text-center px-2">
-                <span className="text-2xl sm:text-3xl font-black text-white">600+</span>
-                <span className="text-xs text-slate-500 uppercase tracking-wide font-medium mt-1">Students</span>
+                <span className="text-3xl sm:text-4xl font-black text-white">600+</span>
+                <span className="text-[10px] text-slate-500 uppercase tracking-[0.2em] font-bold mt-2">Students</span>
               </div>
               <div className="flex flex-col items-center justify-center text-center px-2">
-                <span className="text-2xl sm:text-3xl font-black text-white">60+</span>
-                <span className="text-xs text-slate-500 uppercase tracking-wide font-medium mt-1">Champions</span>
+                <span className="text-3xl sm:text-4xl font-black text-white">60+</span>
+                <span className="text-[10px] text-slate-500 uppercase tracking-[0.2em] font-bold mt-2">Champions</span>
               </div>
             </div>
           </div>
@@ -112,12 +116,12 @@ export function HeroSection() {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] border border-dashed border-slate-700/50 rounded-full animate-[spin_15s_linear_infinite_reverse]" />
 
             <div className="relative aspect-[4/5] w-full max-w-md mx-auto">
-              <div className="relative w-full h-full rounded-[2rem] overflow-hidden border border-slate-700 shadow-2xl z-10">
+              <div className="relative w-full h-full rounded-[3rem] overflow-hidden border-2 border-slate-700 shadow-2xl z-10">
                 {heroImages.map((src, index) => (
                   <Image
                     key={index}
                     src={src}
-                    alt="Chess Academy"
+                    alt="Bharat Chess Academy"
                     fill
                     className={`object-cover transition-all duration-1000 ${
                       index === currentImageIndex ? "opacity-100 scale-100" : "opacity-0 scale-110"
@@ -126,16 +130,16 @@ export function HeroSection() {
                   />
                 ))}
                 
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
                 
-                <div className="absolute bottom-6 left-6 right-6">
-                  <div className="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-xl flex items-center gap-4">
-                    <div className="bg-[#1a5f5f] p-3 rounded-lg text-white">
-                       <Award className="w-6 h-6" />
+                <div className="absolute bottom-8 left-6 right-6">
+                  <div className="bg-white/5 backdrop-blur-xl border border-white/10 p-5 rounded-2xl flex items-center gap-4">
+                    <div className="bg-gradient-to-br from-amber-400 to-orange-600 p-3 rounded-xl text-white shadow-lg">
+                       <Award className="w-7 h-7" />
                     </div>
                     <div>
-                      <p className="text-white font-bold text-lg leading-none">Join The Champions</p>
-                      <p className="text-indigo-200 text-[10px] font-bold uppercase tracking-widest mt-2">Become a Grandmaster</p>
+                      <p className="text-white font-black text-xl leading-none">JOIN THE BEST</p>
+                      <p className="text-indigo-300 text-[10px] font-bold uppercase tracking-[0.2em] mt-2">Master the Board</p>
                     </div>
                   </div>
                 </div>

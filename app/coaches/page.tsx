@@ -126,7 +126,7 @@ export default function CoachesPage() {
             <span>World-Class Faculty</span>
           </div>
           
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 text-white tracking-tight leading-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-white tracking-tight leading-tight">
             Meet Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Mentors</span>
           </h1>
           
