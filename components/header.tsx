@@ -23,7 +23,7 @@ export function Header() {
 
   const navItems: NavItem[] = [
     { name: "Home", href: "/" },
-    { name: "Online Coaching", href: "https://coaching.telanganachessacademy.com/" },
+    { name: "ONLINE COACHING", href: "https://coaching.telanganachessacademy.com/" },
     { name: "Events", href: "https://telanganachessacademy.com/tournaments" },
     { name: "Courses", href: "/courses" },
     { name: "Our Coaches", href: "/coaches" },
