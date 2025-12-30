@@ -52,7 +52,7 @@ export function HeroSection() {
             
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 backdrop-blur-md text-emerald-300 text-xs font-bold tracking-wide uppercase animate-pulse">
               <Crown className="w-3.5 h-3.5" />
-              <span>Certified FIDE Academy</span>
+              <span>Whatsapp +91 98 64 64 64 81</span>
             </div>
 
             <h1 className="text-xl sm:text-4xl md:text-3xl font-black tracking-tight text-white leading-[0.9]">
@@ -64,17 +64,18 @@ export function HeroSection() {
 
             {/* VIBRANT PRIMARY BUTTONS */}
             <div className="flex flex-wrap gap-4 pt-2">
+                 <Button asChild size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-emerald-900/20 transition-all hover:scale-105 active:scale-95 border-0">
+                <Link href="https://pages.razorpay.com/pl_RimudLa05GzfHG/view" target="_blank">
+                  <Trophy className="w-6 h-6 mr-2" /> EVENTS & TOURNAMENTS
+                </Link>
+              </Button>
               <Button asChild size="lg" className="bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-red-900/20 transition-all hover:scale-105 active:scale-95 border-0">
                 <Link href="https://coaching.telanganachessacademy.com/login" target="_blank">
                   <Users className="w-6 h-6 mr-2" /> ONLINE COACHING
                 </Link>
               </Button>
 
-              <Button asChild size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-emerald-900/20 transition-all hover:scale-105 active:scale-95 border-0">
-                <Link href="https://pages.razorpay.com/pl_RimudLa05GzfHG/view" target="_blank">
-                  <Trophy className="w-6 h-6 mr-2" /> EVENTS & TOURNAMENTS
-                </Link>
-              </Button>
+           
             </div>
 
             {/* QUICK ACCESS GRID - DIFFERENT COLORS */}
