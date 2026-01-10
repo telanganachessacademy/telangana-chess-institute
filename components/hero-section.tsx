@@ -65,12 +65,12 @@ export function HeroSection() {
             {/* VIBRANT PRIMARY BUTTONS */}
             <div className="flex flex-wrap gap-4 pt-2">
                  <Button asChild size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-emerald-900/20 transition-all hover:scale-105 active:scale-95 border-0">
-                <Link href="https://pages.razorpay.com/pl_RimudLa05GzfHG/view" target="_blank">
+                <Link href="https://www.telanganachessacademy.com/events" target="_blank">
                   <Trophy className="w-6 h-6 mr-2" /> EVENTS & TOURNAMENTS
                 </Link>
               </Button>
               <Button asChild size="lg" className="bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-red-900/20 transition-all hover:scale-105 active:scale-95 border-0">
-                <Link href="https://coaching.telanganachessacademy.com/login" target="_blank">
+                <Link href="https://svc-ui-7.netlify.app/app" target="_blank">
                   <Users className="w-6 h-6 mr-2" /> ONLINE COACHING
                 </Link>
               </Button>
