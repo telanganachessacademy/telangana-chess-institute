@@ -18,12 +18,12 @@ export function HeroSection() {
   ];
 
   const meetingLinks = [
-    { label: "G-Meet", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/vjj-cfpx-dav?pli=1" },
+    { label: "G-Meet", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/nhx-mfzc-fsi" },
     { label: "START CALL", icon: Play, bg: "from-cyan-500 to-blue-600", href: "https://meet.jit.si/TelanganaChessAcademy" },
-    { label: "Call NARESH", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/wuk-nfie-mgx" },
-    { label: "TCS Meeting", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/atu-ziid-ojg" },
-    { label: "BCA Meeting", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/uux-vyxa-pgq" },
-    { label: "Call Rohith", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/mxj-uwyj-vzp" },
+    { label: "TCA MEETING", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/isn-hyzm-bdk" },
+    { label: "BCA MEETING", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/mwk-zhcq-fts" },
+    { label: "HCI MEETING", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/azx-brjh-ccv" },
+    { label: "NARESH NAIK", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/aoq-xcnz-mwx" },
   ];
 
   useEffect(() => {
