@@ -18,7 +18,7 @@ export function HeroSection() {
   ];
 
   const meetingLinks = [
-    { label: "G-Meet", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/nhx-mfzc-fsi" },
+    { label: "G-MEET", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/nhx-mfzc-fsi" },
     { label: "START CALL", icon: Play, bg: "from-cyan-500 to-blue-600", href: "https://meet.jit.si/TelanganaChessAcademy" },
     { label: "TCA MEETING", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/isn-hyzm-bdk" },
     { label: "BCA MEETING", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/mwk-zhcq-fts" },
