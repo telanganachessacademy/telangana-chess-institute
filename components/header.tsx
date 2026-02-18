@@ -22,7 +22,7 @@ export function Header() {
   }, []);
 
   const navItems: NavItem[] = [
-    { name: "Home", href: "/" },
+    { name: "HOME", href: "/" },
     { name: "ONLINE COACHING", href: "https://svc-ui-7.netlify.app/app" },
     { name: "EVENTS", href: "https://www.telanganachessacademy.com/events" },
     { name: "Courses", href: "/courses" },
