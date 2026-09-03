@@ -23,13 +23,13 @@ export function Header() {
 
   const navItems: NavItem[] = [
     { name: "HOME", href: "/" },
-    { name: "ONLINE COACHING", href: "https://svc-ui-7.netlify.app/app" },
+    { name: "CLASSROOM", href: "https://svc-ui-7.netlify.app/app" },
     { name: "EVENTS", href: "https://www.telanganachessacademy.com/events" },
-    { name: "Courses", href: "/courses" },
-    { name: "Our Coaches", href: "/coaches" },
-    { name: "Gallery", href: "/gallery" },
-    { name: "Blogs", href: "/blogs" },
-    { name: "Contact", href: "/contact" },
+    { name: "COURSE", href: "/courses" },
+    { name: "OUR COACHES", href: "/coaches" },
+    { name: "GALLERY", href: "/gallery" },
+    { name: "BLOGS", href: "/blogs" },
+    { name: "CONTACT", href: "/contact" },
   ];
 
   return (
