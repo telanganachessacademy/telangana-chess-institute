@@ -35,7 +35,7 @@ export function Header() {
   return (
     <header className={`fixed w-full z-50 top-0 left-0 font-sans transition-all duration-300 ${isScrolled ? "bg-white/90 backdrop-blur-md shadow-lg border-b border-slate-200" : "bg-transparent"}`}>
       
-      {/* --- TOP BAR (Only visible when at top) --- */}
+      {/* --- TOP BAR --- */}
       <div className={`overflow-hidden transition-all duration-300 ${isScrolled ? "h-0 opacity-0" : "h-auto opacity-100 bg-slate-50 border-b border-slate-200"}`}>
         <div className="container mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
           <div className="flex items-center gap-4">
@@ -43,7 +43,6 @@ export function Header() {
               <Phone className="w-3 h-3 mr-1.5" /> +91 9864646481
             </a>
             <span className="hidden sm:block text-slate-300">|</span>
-            {/* UPDATED EMAIL */}
             <a href="mailto:telanganachessinstitute@gmail.com" className="flex items-center hover:text-indigo-600 transition-colors">
               <Mail className="w-3 h-3 mr-1.5" /> telanganachessinstitute@gmail.com
             </a>
@@ -69,7 +68,6 @@ export function Header() {
             />
           </div>
           <div className="flex flex-col leading-none">
-            {/* UPDATED NAME */}
             <span className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-indigo-600 transition-colors">
               Telangana Chess Institute
             </span>
@@ -79,11 +77,18 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav className="hidden lg:flex items-center space-x-1">
           {navItems.map((item) => {
-            if (item.name === "Online Coaching" || item.name === "Events") {
+            // Check for buttons that need a new tab
+            if (item.name === "CLASSROOM" || item.name === "EVENTS") {
               return (
-                <Link key={item.name} href={item.href} target="_blank" className="ml-2">
+                <Link 
+                  key={item.name} 
+                  href={item.href} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="ml-2"
+                >
                    <span className={`px-4 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${
-                       item.name === "Online Coaching" 
+                       item.name === "CLASSROOM" 
                        ? "bg-emerald-600 text-white hover:bg-emerald-500 shadow-lg shadow-emerald-200/40" 
                        : "bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200"
                    }`}>
@@ -121,22 +126,26 @@ export function Header() {
         }`}
       >
         <div className="p-4 space-y-2 overflow-y-auto max-h-[70vh]">
-          {navItems.map((item) => (
-            <Link
-              key={item.name}
-              href={item.href}
-              target={item.href.startsWith("http") ? "_blank" : "_self"}
-              onClick={() => setIsMobileMenuOpen(false)}
-              className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors flex items-center justify-between ${
-                item.name === "Online Coaching" 
-                  ? "bg-emerald-600 text-white hover:bg-emerald-500" 
-                  : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-              }`}
-            >
-              <span>{item.name}</span>
-              {item.href.startsWith("http") && <ExternalLink className="w-4 h-4 opacity-50" />}
-            </Link>
-          ))}
+          {navItems.map((item) => {
+            const isExternal = item.href.startsWith("http");
+            return (
+              <Link
+                key={item.name}
+                href={item.href}
+                target={isExternal ? "_blank" : "_self"}
+                rel={isExternal ? "noopener noreferrer" : undefined}
+                onClick={() => setIsMobileMenuOpen(false)}
+                className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors flex items-center justify-between ${
+                  item.name === "CLASSROOM" 
+                    ? "bg-emerald-600 text-white hover:bg-emerald-500" 
+                    : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                }`}
+              >
+                <span>{item.name}</span>
+                {isExternal && <ExternalLink className="w-4 h-4 opacity-50" />}
+              </Link>
+            );
+          })}
           
           <div className="pt-6 mt-6 border-t border-slate-200 grid grid-cols-2 gap-4">
              <a href="tel:+919864646481" className="flex flex-col items-center justify-center p-3 bg-slate-50 rounded-lg text-xs text-slate-500 hover:text-slate-900 hover:bg-slate-100">
