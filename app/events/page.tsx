@@ -131,20 +131,20 @@ export default function EventsPage() {
     <div className="min-h-screen bg-slate-50 font-sans">
       
       {/* --- HERO SECTION --- */}
-      <section className="relative pt-32 pb-20 bg-[#020617] overflow-hidden">
+      <section className="relative pt-32 pb-20 bg-white overflow-hidden">
         {/* Abstract Background */}
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px] pointer-events-none translate-x-1/3 -translate-y-1/3"></div>
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-orange-600/10 rounded-full blur-[100px] pointer-events-none -translate-x-1/3 translate-y-1/3"></div>
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100 rounded-full blur-[100px] pointer-events-none translate-x-1/3 -translate-y-1/3"></div>
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-orange-100 rounded-full blur-[100px] pointer-events-none -translate-x-1/3 translate-y-1/3"></div>
 
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <Badge className="mb-6 bg-blue-900/50 text-blue-300 border-blue-800 px-4 py-1.5 text-sm uppercase tracking-wider">
+          <Badge className="mb-6 bg-blue-50 text-blue-700 border-blue-200 px-4 py-1.5 text-sm uppercase tracking-wider">
             Mark Your Calendars
           </Badge>
-          <h1 className="text-5xl md:text-4xl lg:text-4xl font-bold mb-6 text-white tracking-tight">
-            Upcoming <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-orange-400">Battles</span>
+          <h1 className="text-5xl md:text-4xl lg:text-4xl font-bold mb-6 text-slate-900 tracking-tight">
+            Upcoming <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-orange-600">Battles</span>
           </h1>
-          <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            From local blitz nights to state championships. Join our events to test your skills, learn from masters, and build your rating.
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+            Tournaments, masterclasses, and community gatherings. Compete, learn, and grow with Telangana's best.
           </p>
         </div>
       </section>

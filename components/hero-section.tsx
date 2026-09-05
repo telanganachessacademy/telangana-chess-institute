@@ -62,19 +62,17 @@ export function HeroSection() {
             </h1>
 
             {/* VIBRANT PRIMARY BUTTONS */}
-            <div className="flex flex-wrap gap-4 pt-2">
-                 <Button asChild size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-emerald-200/40 transition-all hover:scale-105 active:scale-95 border-0">
-                <Link href="https://www.telanganachessacademy.com/events" target="_blank">
-                  <Trophy className="w-6 h-6 mr-2" /> EVENTS & TOURNAMENTS
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 max-w-2xl">
+              <Button asChild size="lg" className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-6 h-16 rounded-2xl text-base sm:text-lg shadow-xl shadow-emerald-200/40 transition-all hover:scale-105 active:scale-95 border-0 justify-center">
+                <Link href="https://www.telanganachessacademy.com/events" target="_blank" className="flex items-center justify-center text-center">
+                  <Trophy className="w-6 h-6 mr-2 shrink-0" /> <span>EVENTS & TOURNAMENTS</span>
                 </Link>
               </Button>
-              <Button asChild size="lg" className="bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-8 h-16 rounded-2xl text-lg shadow-xl shadow-red-200/40 transition-all hover:scale-105 active:scale-95 border-0">
-                <Link href="https://svc-ui-7.netlify.app/app" target="_blank">
-                  <Users className="w-6 h-6 mr-2" /> ONLINE COACHING
+              <Button asChild size="lg" className="w-full bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-6 h-16 rounded-2xl text-base sm:text-lg shadow-xl shadow-red-200/40 transition-all hover:scale-105 active:scale-95 border-0 justify-center">
+                <Link href="https://svc-ui-7.netlify.app/app" target="_blank" className="flex items-center justify-center text-center">
+                  <Users className="w-6 h-6 mr-2 shrink-0" /> <span>ONLINE COACHING</span>
                 </Link>
               </Button>
-
-           
             </div>
 
             {/* QUICK ACCESS GRID - DIFFERENT COLORS */}
