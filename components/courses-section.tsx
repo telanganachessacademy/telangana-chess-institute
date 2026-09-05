@@ -30,7 +30,7 @@ export function CoursesSection() {
       price: "₹4,999",
       features: ["Advanced Tactical Patterns", "Positional Understanding", "Opening Repertoire Building", "Tournament Preparation"],
       color: "orange",
-      popular: true, // Highlights this card
+      popular: true,
     },
     {
       level: "Advanced",
@@ -52,32 +52,32 @@ export function CoursesSection() {
     switch (color) {
       case "blue":
         return {
-          border: "border-blue-500/30",
-          iconBg: "bg-blue-500/10",
-          iconColor: "text-blue-400",
-          checkColor: "text-blue-400",
-          badge: "bg-blue-500/10 text-blue-300 border-blue-500/20",
-          btn: "bg-slate-800 hover:bg-slate-700 text-white border-slate-700",
+          border: "border-blue-200",
+          iconBg: "bg-blue-50",
+          iconColor: "text-blue-600",
+          checkColor: "text-blue-600",
+          badge: "bg-blue-50 text-blue-600 border-blue-200",
+          btn: "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-200",
           glow: ""
         };
       case "orange":
         return {
-          border: popular ? "border-orange-500" : "border-orange-500/30",
-          iconBg: "bg-orange-500/10",
-          iconColor: "text-orange-400",
-          checkColor: "text-orange-400",
-          badge: "bg-orange-500 text-white shadow-lg shadow-orange-500/20",
-          btn: "bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-500 hover:to-red-500 text-white shadow-lg shadow-orange-500/25",
-          glow: popular ? "shadow-[0_0_40px_rgba(249,115,22,0.15)] scale-105 z-10" : ""
+          border: popular ? "border-orange-400" : "border-orange-200",
+          iconBg: "bg-orange-50",
+          iconColor: "text-orange-600",
+          checkColor: "text-orange-600",
+          badge: "bg-orange-500 text-white shadow-lg shadow-orange-200/40",
+          btn: "bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-500 hover:to-red-500 text-white shadow-lg shadow-orange-200/30",
+          glow: popular ? "shadow-[0_0_40px_rgba(249,115,22,0.1)] scale-105 z-10" : ""
         };
       case "purple":
         return {
-          border: "border-purple-500/30",
-          iconBg: "bg-purple-500/10",
-          iconColor: "text-purple-400",
-          checkColor: "text-purple-400",
-          badge: "bg-purple-500/10 text-purple-300 border-purple-500/20",
-          btn: "bg-slate-800 hover:bg-slate-700 text-white border-slate-700",
+          border: "border-purple-200",
+          iconBg: "bg-purple-50",
+          iconColor: "text-purple-600",
+          checkColor: "text-purple-600",
+          badge: "bg-purple-50 text-purple-600 border-purple-200",
+          btn: "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-200",
           glow: ""
         };
       default: return {};
@@ -85,33 +85,32 @@ export function CoursesSection() {
   };
 
   return (
-    <section id="courses" className="py-24 bg-[#0B0F19] relative overflow-hidden">
+    <section id="courses" className="py-24 bg-slate-50 relative overflow-hidden">
       
       {/* --- Background Ambience --- */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-indigo-900/10 rounded-full blur-[120px]" />
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 brightness-100 contrast-150 mix-blend-overlay"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-indigo-50/40 rounded-full blur-[120px]" />
         {/* Grid Pattern */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
         
         {/* --- Header --- */}
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 backdrop-blur-md text-indigo-300 text-xs font-bold uppercase tracking-widest shadow-lg">
-            <BookOpen className="w-3.5 h-3.5 fill-indigo-400 text-indigo-400" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-200 bg-indigo-50 backdrop-blur-md text-indigo-700 text-xs font-bold uppercase tracking-widest shadow-sm">
+            <BookOpen className="w-3.5 h-3.5 fill-indigo-500 text-indigo-500" />
             <span>Structured Curriculum</span>
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
             Choose Your <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600">
               Path to Mastery
             </span>
           </h2>
           
-          <p className="text-lg text-slate-400 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-lg text-slate-500 leading-relaxed max-w-2xl mx-auto">
             From first moves to tournament trophies, our curriculum is designed to elevate your game at every stage.
           </p>
         </div>
@@ -125,7 +124,7 @@ export function CoursesSection() {
             return (
               <div
                 key={index}
-                className={`relative bg-slate-900/60 backdrop-blur-md border rounded-3xl p-8 transition-all duration-500 flex flex-col h-full ${styles.border} ${styles.glow} group hover:-translate-y-2`}
+                className={`relative bg-white backdrop-blur-md border rounded-3xl p-8 transition-all duration-500 flex flex-col h-full ${styles.border} ${styles.glow} group hover:-translate-y-2 shadow-sm hover:shadow-xl`}
               >
                 {/* Popular Badge */}
                 {course.popular && (
@@ -136,24 +135,24 @@ export function CoursesSection() {
 
                 {/* Card Header */}
                 <div className="mb-8">
-                  <div className={`w-14 h-14 ${styles.iconBg} rounded-2xl flex items-center justify-center mb-6 border border-white/5`}>
+                  <div className={`w-14 h-14 ${styles.iconBg} rounded-2xl flex items-center justify-center mb-6 border border-slate-100`}>
                     <Icon className={`w-7 h-7 ${styles.iconColor}`} />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-3">{course.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed min-h-[40px]">
+                  <h3 className="text-2xl font-bold text-slate-900 mb-3">{course.title}</h3>
+                  <p className="text-slate-500 text-sm leading-relaxed min-h-[40px]">
                     {course.description}
                   </p>
                 </div>
 
                 {/* Meta Stats (Glass Strip) */}
-                <div className="flex items-center justify-between py-4 border-t border-b border-slate-800 mb-8 bg-slate-950/30 rounded-lg px-2">
-                  <div className="flex items-center text-xs font-semibold text-slate-400">
-                    <Clock className="w-3.5 h-3.5 mr-1.5 text-slate-500" /> {course.duration}
+                <div className="flex items-center justify-between py-4 border-t border-b border-slate-200 mb-8 bg-slate-50 rounded-lg px-2">
+                  <div className="flex items-center text-xs font-semibold text-slate-500">
+                    <Clock className="w-3.5 h-3.5 mr-1.5 text-slate-400" /> {course.duration}
                   </div>
-                  <div className="flex items-center text-xs font-semibold text-slate-400">
-                    <Users className="w-3.5 h-3.5 mr-1.5 text-slate-500" /> {course.students}
+                  <div className="flex items-center text-xs font-semibold text-slate-500">
+                    <Users className="w-3.5 h-3.5 mr-1.5 text-slate-400" /> {course.students}
                   </div>
-                  <div className="flex items-center text-xs font-semibold text-slate-400">
+                  <div className="flex items-center text-xs font-semibold text-slate-500">
                     <Star className="w-3.5 h-3.5 mr-1.5 text-yellow-500 fill-yellow-500" /> {course.rating}
                   </div>
                 </div>
@@ -165,7 +164,7 @@ export function CoursesSection() {
                       <div className={`mt-0.5 mr-3 flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center ${styles.iconBg}`}>
                         <Check className={`w-3 h-3 ${styles.checkColor}`} />
                       </div>
-                      <span className="text-sm text-slate-300 font-medium group-hover:text-white transition-colors">{feature}</span>
+                      <span className="text-sm text-slate-600 font-medium group-hover:text-slate-900 transition-colors">{feature}</span>
                     </div>
                   ))}
                 </div>
@@ -173,8 +172,8 @@ export function CoursesSection() {
                 {/* Pricing & CTA */}
                 <div className="mt-auto">
                   <div className="flex items-baseline mb-6">
-                    <span className="text-4xl font-black text-white">{course.price}</span>
-                    <span className="text-slate-500 text-sm ml-2 font-medium">/ course</span>
+                    <span className="text-4xl font-black text-slate-900">{course.price}</span>
+                    <span className="text-slate-400 text-sm ml-2 font-medium">/ course</span>
                   </div>
                   
                   <Link href="/contact" className="w-full">

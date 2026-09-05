@@ -33,22 +33,22 @@ export function Header() {
   ];
 
   return (
-    <header className={`fixed w-full z-50 top-0 left-0 font-sans transition-all duration-300 ${isScrolled ? "bg-[#0B0F19]/90 backdrop-blur-md shadow-lg border-b border-slate-800" : "bg-transparent"}`}>
+    <header className={`fixed w-full z-50 top-0 left-0 font-sans transition-all duration-300 ${isScrolled ? "bg-white/90 backdrop-blur-md shadow-lg border-b border-slate-200" : "bg-transparent"}`}>
       
       {/* --- TOP BAR (Only visible when at top) --- */}
-      <div className={`overflow-hidden transition-all duration-300 ${isScrolled ? "h-0 opacity-0" : "h-auto opacity-100 bg-[#0B0F19] border-b border-slate-800"}`}>
-        <div className="container mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400">
+      <div className={`overflow-hidden transition-all duration-300 ${isScrolled ? "h-0 opacity-0" : "h-auto opacity-100 bg-slate-50 border-b border-slate-200"}`}>
+        <div className="container mx-auto max-w-7xl px-4 py-2 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
           <div className="flex items-center gap-4">
-            <a href="tel:+919864646481" className="flex items-center hover:text-emerald-400 transition-colors">
+            <a href="tel:+919864646481" className="flex items-center hover:text-indigo-600 transition-colors">
               <Phone className="w-3 h-3 mr-1.5" /> +91 9864646481
             </a>
-            <span className="hidden sm:block text-slate-700">|</span>
+            <span className="hidden sm:block text-slate-300">|</span>
             {/* UPDATED EMAIL */}
-            <a href="mailto:telanganachessinstitute@gmail.com" className="flex items-center hover:text-emerald-400 transition-colors">
+            <a href="mailto:telanganachessinstitute@gmail.com" className="flex items-center hover:text-indigo-600 transition-colors">
               <Mail className="w-3 h-3 mr-1.5" /> telanganachessinstitute@gmail.com
             </a>
           </div>
-          <div className="hidden sm:block font-medium tracking-wide uppercase text-slate-500">
+          <div className="hidden sm:block font-medium tracking-wide uppercase text-slate-400">
             Checkmate Your Limits
           </div>
         </div>
@@ -59,7 +59,7 @@ export function Header() {
         
         {/* Logo Section */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-lg overflow-hidden bg-white/5 border border-white/10 p-0.5">
+          <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-lg overflow-hidden bg-slate-100 border border-slate-200 p-0.5">
             <Image
               src="/logo.jpeg"
               alt="Telangana Chess Institute"
@@ -70,7 +70,7 @@ export function Header() {
           </div>
           <div className="flex flex-col leading-none">
             {/* UPDATED NAME */}
-            <span className="text-lg sm:text-xl font-bold text-white tracking-tight group-hover:text-emerald-400 transition-colors">
+            <span className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-indigo-600 transition-colors">
               Telangana Chess Institute
             </span>
           </div>
@@ -84,8 +84,8 @@ export function Header() {
                 <Link key={item.name} href={item.href} target="_blank" className="ml-2">
                    <span className={`px-4 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${
                        item.name === "Online Coaching" 
-                       ? "bg-emerald-600 text-white hover:bg-emerald-500 shadow-lg shadow-emerald-900/20" 
-                       : "bg-slate-800 text-white hover:bg-slate-700 border border-slate-700"
+                       ? "bg-emerald-600 text-white hover:bg-emerald-500 shadow-lg shadow-emerald-200/40" 
+                       : "bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200"
                    }`}>
                       {item.name}
                       <ExternalLink className="w-3 h-3 opacity-70" />
@@ -97,7 +97,7 @@ export function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="px-3 py-2 text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+                className="px-3 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors"
               >
                 {item.name}
               </Link>
@@ -108,7 +108,7 @@ export function Header() {
         {/* Mobile Menu Toggle */}
         <button 
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-colors"
+          className="lg:hidden p-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-colors"
         >
           {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -116,7 +116,7 @@ export function Header() {
 
       {/* --- MOBILE MENU OVERLAY --- */}
       <div 
-        className={`fixed inset-x-0 top-[110px] bg-[#0B0F19] border-t border-slate-800 shadow-2xl transition-all duration-300 ease-in-out lg:hidden overflow-hidden ${
+        className={`fixed inset-x-0 top-[110px] bg-white border-t border-slate-200 shadow-2xl transition-all duration-300 ease-in-out lg:hidden overflow-hidden ${
           isMobileMenuOpen ? "max-h-[80vh] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
@@ -130,7 +130,7 @@ export function Header() {
               className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors flex items-center justify-between ${
                 item.name === "Online Coaching" 
                   ? "bg-emerald-600 text-white hover:bg-emerald-500" 
-                  : "text-slate-300 hover:bg-white/5 hover:text-white"
+                  : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
               }`}
             >
               <span>{item.name}</span>
@@ -138,12 +138,12 @@ export function Header() {
             </Link>
           ))}
           
-          <div className="pt-6 mt-6 border-t border-slate-800 grid grid-cols-2 gap-4">
-             <a href="tel:+919864646481" className="flex flex-col items-center justify-center p-3 bg-slate-800 rounded-lg text-xs text-slate-400 hover:text-white hover:bg-slate-700">
+          <div className="pt-6 mt-6 border-t border-slate-200 grid grid-cols-2 gap-4">
+             <a href="tel:+919864646481" className="flex flex-col items-center justify-center p-3 bg-slate-50 rounded-lg text-xs text-slate-500 hover:text-slate-900 hover:bg-slate-100">
                 <Phone className="w-5 h-5 mb-1 text-emerald-500" />
                 <span>Call Us</span>
              </a>
-             <a href="mailto:telanganachessinstitute@gmail.com" className="flex flex-col items-center justify-center p-3 bg-slate-800 rounded-lg text-xs text-slate-400 hover:text-white hover:bg-slate-700">
+             <a href="mailto:telanganachessinstitute@gmail.com" className="flex flex-col items-center justify-center p-3 bg-slate-50 rounded-lg text-xs text-slate-500 hover:text-slate-900 hover:bg-slate-100">
                 <Mail className="w-5 h-5 mb-1 text-emerald-500" />
                 <span>Email Us</span>
              </a>

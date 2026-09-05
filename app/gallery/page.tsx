@@ -71,7 +71,7 @@ const galleryImages = [
     description: "Schools competing for the championship title",
   },
   {
-    id: 8, // Fixed duplicate ID
+    id: 8,
     src: "/certificate.jpg",
     alt: "School Tournament",
     category: "certificate",
@@ -117,32 +117,31 @@ export default function GalleryPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0B0F19] font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div className="min-h-screen bg-white font-sans selection:bg-indigo-500/30 selection:text-indigo-900">
       
       {/* --- HERO SECTION --- */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         {/* Background Ambience */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-indigo-600/10 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3"></div>
-           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-600/10 rounded-full blur-[100px] -translate-x-1/3 translate-y-1/3"></div>
-           <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 brightness-100 contrast-150 mix-blend-overlay"></div>
+           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-indigo-50/60 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3"></div>
+           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-50/50 rounded-full blur-[100px] -translate-x-1/3 translate-y-1/3"></div>
         </div>
 
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <Badge className="mb-6 bg-indigo-500/10 text-indigo-300 border-indigo-500/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-lg">
+          <Badge className="mb-6 bg-indigo-50 text-indigo-700 border-indigo-200 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-sm">
             Visual Journey
           </Badge>
-          <h1 className="text-5xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-white tracking-tight">
-            Moments of <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Mastery</span>
+          <h1 className="text-5xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-slate-900 tracking-tight">
+            Moments of <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-purple-600 to-emerald-600">Mastery</span>
           </h1>
-          <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed border-t border-slate-800 pt-6 mt-6">
+          <p className="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed border-t border-slate-200 pt-6 mt-6">
             Explore the vibrant life at Telangana Chess Institute. From intense tournament battles to joyous award ceremonies.
           </p>
         </div>
       </section>
 
       {/* --- GALLERY CONTROLS --- */}
-      <section className="sticky top-0 z-30 bg-[#0B0F19]/80 backdrop-blur-xl border-b border-slate-800 py-4 shadow-lg shadow-black/50">
+      <section className="sticky top-0 z-30 bg-white/80 backdrop-blur-xl border-b border-slate-200 py-4 shadow-sm">
         <div className="container mx-auto px-4 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-4">
           
           {/* Categories */}
@@ -151,14 +150,13 @@ export default function GalleryPage() {
               const Icon = category.icon;
               const isSelected = selectedCategory === category.id;
               
-              // Dynamic Style Logic for Dark Theme
-              let btnClass = "bg-slate-900 border-slate-700 text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-600";
+              let btnClass = "bg-white border-slate-200 text-slate-500 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300";
               
               if (isSelected) {
-                 if(category.id === 'all') btnClass = "bg-indigo-600 text-white border-indigo-500 shadow-[0_0_15px_rgba(99,102,241,0.4)]";
-                 else if(category.id === 'tournaments') btnClass = "bg-orange-500 text-white border-orange-400 shadow-[0_0_15px_rgba(249,115,22,0.4)]";
-                 else if(category.id === 'certificate') btnClass = "bg-purple-600 text-white border-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.4)]";
-                 else btnClass = "bg-emerald-600 text-white border-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.4)]";
+                 if(category.id === 'all') btnClass = "bg-indigo-600 text-white border-indigo-500 shadow-lg shadow-indigo-200/40";
+                 else if(category.id === 'tournaments') btnClass = "bg-orange-500 text-white border-orange-400 shadow-lg shadow-orange-200/40";
+                 else if(category.id === 'certificate') btnClass = "bg-purple-600 text-white border-purple-500 shadow-lg shadow-purple-200/40";
+                 else btnClass = "bg-emerald-600 text-white border-emerald-500 shadow-lg shadow-emerald-200/40";
               }
 
               return (
@@ -175,16 +173,16 @@ export default function GalleryPage() {
           </div>
 
           {/* View Toggle */}
-          <div className="bg-slate-900 border border-slate-800 p-1 rounded-lg flex items-center">
+          <div className="bg-slate-100 border border-slate-200 p-1 rounded-lg flex items-center">
             <button 
               onClick={() => setViewMode("grid")} 
-              className={`p-2 rounded-md transition-all ${viewMode === "grid" ? "bg-slate-800 text-white shadow-sm" : "text-slate-500 hover:text-slate-300"}`}
+              className={`p-2 rounded-md transition-all ${viewMode === "grid" ? "bg-white text-slate-900 shadow-sm" : "text-slate-400 hover:text-slate-600"}`}
             >
               <Grid3X3 className="w-4 h-4" />
             </button>
             <button 
               onClick={() => setViewMode("masonry")} 
-              className={`p-2 rounded-md transition-all ${viewMode === "masonry" ? "bg-slate-800 text-white shadow-sm" : "text-slate-500 hover:text-slate-300"}`}
+              className={`p-2 rounded-md transition-all ${viewMode === "masonry" ? "bg-white text-slate-900 shadow-sm" : "text-slate-400 hover:text-slate-600"}`}
             >
               <StretchHorizontal className="w-4 h-4" />
             </button>
@@ -211,18 +209,18 @@ export default function GalleryPage() {
               {filteredImages.map((image, index) => (
                 <div
                   key={image.id}
-                  className="group relative cursor-zoom-in break-inside-avoid mb-6 rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:border-slate-600 hover:shadow-indigo-500/10"
+                  className="group relative cursor-zoom-in break-inside-avoid mb-6 rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm transition-all duration-300 transform hover:-translate-y-2 hover:border-slate-300 hover:shadow-xl"
                   onClick={() => openLightbox(image)}
                 >
                   <img
                     src={image.src}
                     alt={image.alt}
-                    className="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity"
+                    className="w-full h-auto object-cover opacity-95 group-hover:opacity-100 transition-opacity"
                     loading="lazy"
                   />
                   
                   {/* Overlay Gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                     <Badge className={`self-start mb-2 border-0 text-white text-[10px] uppercase font-bold tracking-widest ${
                        image.category === 'tournaments' ? 'bg-orange-500' :
                        image.category === 'certificate' ? 'bg-purple-600' : 'bg-emerald-600'
@@ -230,7 +228,7 @@ export default function GalleryPage() {
                       {image.category}
                     </Badge>
                     <h3 className="text-white font-bold text-lg leading-tight mb-1">{image.title}</h3>
-                    <p className="text-slate-400 text-xs line-clamp-2">{image.description}</p>
+                    <p className="text-slate-300 text-xs line-clamp-2">{image.description}</p>
                   </div>
                 </div>
               ))}

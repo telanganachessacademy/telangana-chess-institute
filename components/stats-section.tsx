@@ -31,7 +31,7 @@ const StatCard = ({ item, isVisible, index }: { item: any; isVisible: boolean; i
 
   return (
     <div
-      className={`relative group bg-slate-900/40 backdrop-blur-md border border-slate-800 rounded-3xl p-8 overflow-hidden hover:bg-slate-900/60 hover:border-slate-700 hover:-translate-y-2 transition-all duration-500 ${
+      className={`relative group bg-white backdrop-blur-md border border-slate-200 rounded-3xl p-8 overflow-hidden hover:bg-slate-50 hover:border-slate-300 hover:-translate-y-2 transition-all duration-500 shadow-sm hover:shadow-xl ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
       }`}
       style={{ transitionDelay: `${index * 150}ms` }}
@@ -49,14 +49,14 @@ const StatCard = ({ item, isVisible, index }: { item: any; isVisible: boolean; i
       {/* Content */}
       <div className="relative z-10">
         <div className="flex items-baseline gap-1 mb-2">
-          <span className="text-5xl font-black text-white tracking-tight">
+          <span className="text-5xl font-black text-slate-900 tracking-tight">
             {count}
           </span>
           <span className={`text-4xl font-black text-transparent bg-clip-text bg-gradient-to-br ${item.gradient}`}>
             {item.suffix}
           </span>
         </div>
-        <h3 className="text-slate-400 font-bold uppercase tracking-widest text-xs">
+        <h3 className="text-slate-500 font-bold uppercase tracking-widest text-xs">
           {item.label}
         </h3>
       </div>
@@ -95,7 +95,7 @@ export function StatsSection() {
       icon: Trophy,
       textColor: "text-amber-500",
       gradient: "from-amber-500 to-orange-600",
-      shadowColor: "shadow-orange-500/20",
+      shadowColor: "shadow-orange-200/40",
     },
     {
       value: "500",
@@ -104,7 +104,7 @@ export function StatsSection() {
       icon: Users,
       textColor: "text-emerald-500",
       gradient: "from-emerald-500 to-teal-600",
-      shadowColor: "shadow-emerald-500/20",
+      shadowColor: "shadow-emerald-200/40",
     },
     {
       value: "15",
@@ -113,7 +113,7 @@ export function StatsSection() {
       icon: GraduationCap,
       textColor: "text-indigo-500",
       gradient: "from-indigo-500 to-blue-600",
-      shadowColor: "shadow-indigo-500/20",
+      shadowColor: "shadow-indigo-200/40",
     },
     {
       value: "1000",
@@ -122,40 +122,38 @@ export function StatsSection() {
       icon: Swords,
       textColor: "text-rose-500",
       gradient: "from-rose-500 to-red-600",
-      shadowColor: "shadow-rose-500/20",
+      shadowColor: "shadow-rose-200/40",
     },
   ];
 
   return (
     <section
       ref={sectionRef}
-      className="py-24 relative bg-[#0B0F19] overflow-hidden"
+      className="py-24 relative bg-slate-50 overflow-hidden"
     >
       {/* --- Background Ambience --- */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Glowing Orbs */}
-        <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-600/5 rounded-full blur-[100px]" />
-        <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-emerald-600/5 rounded-full blur-[100px]" />
-        {/* Noise Texture */}
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 brightness-100 contrast-150 mix-blend-overlay"></div>
+        <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-100/30 rounded-full blur-[100px]" />
+        <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-emerald-100/30 rounded-full blur-[100px]" />
         {/* Grid */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
       </div>
       
       <div className="container mx-auto px-4 relative z-10">
         
         {/* Header */}
         <div className={`text-center mb-20 transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 backdrop-blur-md text-indigo-300 text-xs font-bold uppercase tracking-widest shadow-lg mb-6">
-            <ChartBar className="w-3.5 h-3.5 fill-indigo-400 text-indigo-400" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-200 bg-indigo-50 backdrop-blur-md text-indigo-700 text-xs font-bold uppercase tracking-widest shadow-sm mb-6">
+            <ChartBar className="w-3.5 h-3.5 fill-indigo-500 text-indigo-500" />
             <span>Proven Results</span>
           </div>
           
-          <h2 className="text-4xl md:text-4xl font-extrabold text-white mb-6 tracking-tight">
-            Our Numbers <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400">Speak Volumes</span>
+          <h2 className="text-4xl md:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">
+            Our Numbers <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-emerald-600">Speak Volumes</span>
           </h2>
           
-          <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed">
             We measure our success by the growth of our students. Here is the impact Telangana Chess Institute has created in the chess community.
           </p>
         </div>

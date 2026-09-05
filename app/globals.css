@@ -4,40 +4,40 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated to chess-themed color palette: deep green, beige, and gold */
-  --background: #eeeed2; /* Beige background */
-  --foreground: #2d3748; /* Dark gray for text */
-  --card: #ffffff; /* White cards for contrast */
-  --card-foreground: #2d3748;
+  /* Light theme - clean white backgrounds with dark text */
+  --background: #ffffff;
+  --foreground: #1e293b;
+  --card: #ffffff;
+  --card-foreground: #1e293b;
   --popover: #ffffff;
-  --popover-foreground: #2d3748;
-  --primary: #769656; /* Deep green for primary actions */
+  --popover-foreground: #1e293b;
+  --primary: #4f46e5; /* Indigo for primary actions */
   --primary-foreground: #ffffff;
-  --secondary: #baca44; /* Gold for secondary elements */
-  --secondary-foreground: #2d3748;
-  --muted: #f7f7f0; /* Lighter beige for muted elements */
-  --muted-foreground: #4a5568;
-  --accent: #baca44; /* Gold accent color */
-  --accent-foreground: #2d3748;
-  --destructive: #e53e3e;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #1e293b;
+  --muted: #f8fafc;
+  --muted-foreground: #64748b;
+  --accent: #f1f5f9;
+  --accent-foreground: #1e293b;
+  --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #d4d4aa; /* Muted gold for borders */
+  --border: #e2e8f0;
   --input: #ffffff;
-  --ring: rgba(118, 150, 86, 0.5); /* Deep green ring */
-  --chart-1: #769656;
-  --chart-2: #baca44;
-  --chart-3: #2d3748;
-  --chart-4: #eeeed2;
-  --chart-5: #e53e3e;
+  --ring: rgba(79, 70, 229, 0.5);
+  --chart-1: #4f46e5;
+  --chart-2: #10b981;
+  --chart-3: #1e293b;
+  --chart-4: #f1f5f9;
+  --chart-5: #ef4444;
   --radius: 0.5rem;
   --sidebar: #ffffff;
-  --sidebar-foreground: #2d3748;
-  --sidebar-primary: #769656;
+  --sidebar-foreground: #1e293b;
+  --sidebar-primary: #4f46e5;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #baca44;
-  --sidebar-accent-foreground: #2d3748;
-  --sidebar-border: #d4d4aa;
-  --sidebar-ring: rgba(118, 150, 86, 0.5);
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #1e293b;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: rgba(79, 70, 229, 0.5);
 }
 
 .dark {

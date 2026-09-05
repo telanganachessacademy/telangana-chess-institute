@@ -244,26 +244,25 @@ export default function CoursesPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0B0F19] font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div className="min-h-screen bg-white font-sans selection:bg-indigo-500/30 selection:text-indigo-900">
       
       {/* --- HERO SECTION --- */}
       <section className="relative pt-32 pb-24 overflow-hidden">
         {/* Background Ambience */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3"></div>
-           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-600/10 rounded-full blur-[100px] -translate-x-1/3 translate-y-1/3"></div>
-           <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 brightness-100 contrast-150 mix-blend-overlay"></div>
+           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-50/50 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3"></div>
+           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-50/50 rounded-full blur-[100px] -translate-x-1/3 translate-y-1/3"></div>
         </div>
 
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <Badge className="mb-6 bg-indigo-500/10 text-indigo-300 border-indigo-500/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-lg">
+          <Badge className="mb-6 bg-indigo-50 text-indigo-700 border-indigo-200 px-4 py-1.5 text-xs font-bold uppercase tracking-widest shadow-sm">
             Curriculum
           </Badge>
-          <h1 className="text-4xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-white tracking-tight">
+          <h1 className="text-4xl md:text-6xl lg:text-4xl font-extrabold mb-6 text-slate-900 tracking-tight">
             Master the Game at <br/>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-emerald-400">Every Level</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 via-purple-600 to-emerald-600">Every Level</span>
           </h1>
-          <p className="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed border-t border-slate-800 pt-6">
+          <p className="text-lg md:text-xl text-slate-500 max-w-3xl mx-auto leading-relaxed border-t border-slate-200 pt-6">
             From your first move to your first tournament win. Our structured curriculum is designed to take you from beginner to expert.
           </p>
         </div>
@@ -274,20 +273,20 @@ export default function CoursesPage() {
         <div className="container mx-auto max-w-5xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { level: "Beginner", desc: "Foundations & Rules", color: "text-indigo-400", border: "border-indigo-500", bg: "bg-indigo-500/10" },
-              { level: "Intermediate", desc: "Tactics & Strategy", color: "text-orange-400", border: "border-orange-500", bg: "bg-orange-500/10" },
-              { level: "Advanced", desc: "Competition & Mastery", color: "text-purple-400", border: "border-purple-500", bg: "bg-purple-500/10" },
+              { level: "Beginner", desc: "Foundations & Rules", color: "text-indigo-600", border: "border-indigo-400", bg: "bg-indigo-50" },
+              { level: "Intermediate", desc: "Tactics & Strategy", color: "text-orange-600", border: "border-orange-400", bg: "bg-orange-50" },
+              { level: "Advanced", desc: "Competition & Mastery", color: "text-purple-600", border: "border-purple-400", bg: "bg-purple-50" },
             ].map((item, idx) => (
               <div 
                 key={idx} 
-                className={`bg-slate-900/60 backdrop-blur-md rounded-2xl shadow-xl p-8 border-t-4 hover:-translate-y-2 transition-transform duration-300 border border-slate-800 ${item.border}`}
+                className={`bg-white backdrop-blur-md rounded-2xl shadow-lg p-8 border-t-4 hover:-translate-y-2 transition-transform duration-300 border border-slate-200 ${item.border}`}
                 style={{borderTopColor: "inherit"}}
               >
-                <div className={`w-12 h-12 rounded-xl flex items-center justify-center font-bold text-xl mb-4 shadow-inner border border-white/5 ${item.bg} ${item.color}`}>
+                <div className={`w-12 h-12 rounded-xl flex items-center justify-center font-bold text-xl mb-4 border border-slate-100 ${item.bg} ${item.color}`}>
                   {idx + 1}
                 </div>
-                <h3 className="text-xl font-bold text-white mb-1">{item.level}</h3>
-                <p className="text-slate-400 text-sm">{item.desc}</p>
+                <h3 className="text-xl font-bold text-slate-900 mb-1">{item.level}</h3>
+                <p className="text-slate-500 text-sm">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -304,7 +303,7 @@ export default function CoursesPage() {
               return (
                 <div 
                   key={index} 
-                  className={`group bg-slate-900/40 backdrop-blur-md rounded-[2rem] border border-slate-800 overflow-hidden transition-all duration-500 hover:-translate-y-1 flex flex-col ${styles.border} ${styles.glow}`}
+                  className={`group bg-white backdrop-blur-md rounded-[2rem] border border-slate-200 overflow-hidden transition-all duration-500 hover:-translate-y-1 flex flex-col shadow-sm hover:shadow-xl ${styles.border} ${styles.glow}`}
                 >
                   
                   {/* Card Header */}
@@ -314,48 +313,48 @@ export default function CoursesPage() {
                         <course.icon className={`w-8 h-8 ${styles.iconColor}`} />
                       </div>
                       <div className="text-right">
-                        <span className="block text-3xl font-black text-white">{course.price}</span>
-                        <span className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">/ course</span>
+                        <span className="block text-3xl font-black text-slate-900">{course.price}</span>
+                        <span className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">/ course</span>
                       </div>
                     </div>
 
-                    <h3 className="text-2xl font-bold text-white mb-3">{course.title}</h3>
-                    <p className="text-slate-400 text-sm leading-relaxed mb-6 border-l-2 border-slate-700 pl-4">{course.description}</p>
+                    <h3 className="text-2xl font-bold text-slate-900 mb-3">{course.title}</h3>
+                    <p className="text-slate-500 text-sm leading-relaxed mb-6 border-l-2 border-slate-200 pl-4">{course.description}</p>
 
                     {/* Meta Stats Row (Glass Strip) */}
-                    <div className="grid grid-cols-3 gap-4 py-4 border-t border-b border-slate-800 bg-slate-950/30 rounded-lg px-2">
+                    <div className="grid grid-cols-3 gap-4 py-4 border-t border-b border-slate-200 bg-slate-50 rounded-lg px-2">
                        <div className="flex items-center gap-2 justify-center lg:justify-start">
-                          <Clock className="w-4 h-4 text-slate-500" />
+                          <Clock className="w-4 h-4 text-slate-400" />
                           <div>
-                            <p className="hidden sm:block text-[10px] uppercase text-slate-500 font-bold tracking-wider">Duration</p>
-                            <p className="text-xs sm:text-sm font-bold text-slate-300">{course.duration}</p>
+                            <p className="hidden sm:block text-[10px] uppercase text-slate-400 font-bold tracking-wider">Duration</p>
+                            <p className="text-xs sm:text-sm font-bold text-slate-700">{course.duration}</p>
                           </div>
                        </div>
                        <div className="flex items-center gap-2 justify-center lg:justify-start">
-                          <Users className="w-4 h-4 text-slate-500" />
+                          <Users className="w-4 h-4 text-slate-400" />
                           <div>
-                            <p className="hidden sm:block text-[10px] uppercase text-slate-500 font-bold tracking-wider">Size</p>
-                            <p className="text-xs sm:text-sm font-bold text-slate-300">{course.classSize}</p>
+                            <p className="hidden sm:block text-[10px] uppercase text-slate-400 font-bold tracking-wider">Size</p>
+                            <p className="text-xs sm:text-sm font-bold text-slate-700">{course.classSize}</p>
                           </div>
                        </div>
                        <div className="flex items-center gap-2 justify-center lg:justify-start">
-                          <Star className="w-4 h-4 text-slate-500" />
+                          <Star className="w-4 h-4 text-slate-400" />
                           <div>
-                            <p className="hidden sm:block text-[10px] uppercase text-slate-500 font-bold tracking-wider">Rating</p>
-                            <p className="text-xs sm:text-sm font-bold text-slate-300">{course.rating}</p>
+                            <p className="hidden sm:block text-[10px] uppercase text-slate-400 font-bold tracking-wider">Rating</p>
+                            <p className="text-xs sm:text-sm font-bold text-slate-700">{course.rating}</p>
                           </div>
                        </div>
                     </div>
                   </div>
 
                   {/* Syllabus / Features */}
-                  <div className="px-8 py-6 bg-slate-950/40 flex-grow">
-                    <h4 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-4 flex items-center gap-2">
+                  <div className="px-8 py-6 bg-slate-50/50 flex-grow">
+                    <h4 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4 flex items-center gap-2">
                       <Sparkles className="w-3 h-3" /> Syllabus Highlights
                     </h4>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-4">
                       {course.features.slice(0, 4).map((feature, i) => (
-                        <li key={i} className="flex items-start gap-2 text-sm text-slate-300">
+                        <li key={i} className="flex items-start gap-2 text-sm text-slate-600">
                           <CheckCircle2 className={`w-4 h-4 mt-0.5 flex-shrink-0 ${styles.check}`} />
                           <span className="leading-tight">{feature}</span>
                         </li>
@@ -363,7 +362,7 @@ export default function CoursesPage() {
                       
                       {/* Expanded View */}
                       {expandedCourses[index] && course.features.slice(4).map((feature, i) => (
-                        <li key={i} className="flex items-start gap-2 text-sm text-slate-300 animate-in fade-in slide-in-from-top-2 duration-300">
+                        <li key={i} className="flex items-start gap-2 text-sm text-slate-600 animate-in fade-in slide-in-from-top-2 duration-300">
                           <CheckCircle2 className={`w-4 h-4 mt-0.5 flex-shrink-0 ${styles.check}`} />
                           <span className="leading-tight">{feature}</span>
                         </li>
@@ -373,7 +372,7 @@ export default function CoursesPage() {
                     {course.features.length > 4 && (
                       <button 
                         onClick={() => toggleFeatures(index)}
-                        className="mt-6 flex items-center gap-1 text-xs font-bold text-slate-500 hover:text-white transition-colors uppercase tracking-wide"
+                        className="mt-6 flex items-center gap-1 text-xs font-bold text-slate-400 hover:text-slate-900 transition-colors uppercase tracking-wide"
                       >
                         {expandedCourses[index] ? (
                           <>Show Less <ChevronUp className="w-3 h-3" /></>
@@ -392,7 +391,7 @@ export default function CoursesPage() {
                       </Button>
                     </Link>
                     <Link href="/contact">
-                      <Button variant="outline" className="h-12 w-full rounded-xl font-bold border-slate-700 bg-transparent text-slate-400 hover:bg-slate-800 hover:text-white hover:border-slate-600">
+                      <Button variant="outline" className="h-12 w-full rounded-xl font-bold border-slate-200 bg-transparent text-slate-500 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300">
                         Details
                       </Button>
                     </Link>
@@ -405,23 +404,23 @@ export default function CoursesPage() {
         </div>
       </section>
 
-      {/* --- WHY CHOOSE US (Dark Panel) --- */}
-      <section className="py-20 bg-slate-900/50 relative overflow-hidden border-t border-slate-800">
-         <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+      {/* --- WHY CHOOSE US --- */}
+      <section className="py-20 bg-slate-50 relative overflow-hidden border-t border-slate-200">
+         <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
 
          <div className="container mx-auto px-4 relative z-10 text-center">
-            <h2 className="text-3xl font-bold text-white mb-12">Why Train With Us?</h2>
+            <h2 className="text-3xl font-bold text-slate-900 mb-12">Why Train With Us?</h2>
             
             <div className="grid md:grid-cols-3 gap-8">
               {[
-                { icon: Users, title: "Small Batches", desc: "We limit class sizes to ensure every student gets personal attention from the coach.", color: "text-indigo-400" },
-                { icon: Trophy, title: "Proven Success", desc: "Our structured curriculum has produced state champions and rated players consistently.", color: "text-amber-400" },
-                { icon: Zap, title: "Interactive Learning", desc: "We use modern tools, puzzles, and game analysis to make learning engaging.", color: "text-emerald-400" },
+                { icon: Users, title: "Small Batches", desc: "We limit class sizes to ensure every student gets personal attention from the coach.", color: "text-indigo-600" },
+                { icon: Trophy, title: "Proven Success", desc: "Our structured curriculum has produced state champions and rated players consistently.", color: "text-amber-600" },
+                { icon: Zap, title: "Interactive Learning", desc: "We use modern tools, puzzles, and game analysis to make learning engaging.", color: "text-emerald-600" },
               ].map((item, i) => (
-                <div key={i} className="bg-slate-950/60 backdrop-blur-sm p-8 rounded-3xl border border-slate-800 hover:border-slate-700 transition-colors">
+                <div key={i} className="bg-white backdrop-blur-sm p-8 rounded-3xl border border-slate-200 hover:border-slate-300 transition-colors shadow-sm hover:shadow-lg">
                   <item.icon className={`w-12 h-12 mx-auto mb-6 ${item.color}`} />
-                  <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed">{item.desc}</p>
+                  <h3 className="text-xl font-bold text-slate-900 mb-3">{item.title}</h3>
+                  <p className="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
                 </div>
               ))}
             </div>
