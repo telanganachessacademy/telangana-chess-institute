@@ -23,7 +23,7 @@ export function HeroSection() {
     { label: "G-MEET", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/nhx-mfzc-fsi" },
     { label: "BCA MEETING", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/mwk-zhcq-fts" },
     { label: "HCI MEETING", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/azx-brjh-ccv" },
-    { label: "COACH NARESH", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/aoq-xcnz-mwx" },
+    { label: "COACH Naresh", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/aoq-xcnz-mwx" },
   ];
 
   useEffect(() => {
