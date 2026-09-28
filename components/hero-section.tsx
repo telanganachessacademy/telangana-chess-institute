@@ -21,8 +21,8 @@ export function HeroSection() {
     { label: "TCA MEETING", icon: VideoIcon, bg: "from-blue-600 to-indigo-600", href: "https://meet.google.com/isn-hyzm-bdk" },
     { label: "START CALL", icon: Play, bg: "from-cyan-500 to-blue-600", href: "https://meet.jit.si/TelanganaChessAcademy" },
     { label: "G-MEET", icon: Play, bg: "from-purple-600 to-fuchsia-600", href: "https://meet.google.com/nhx-mfzc-fsi" },
-    { label: "BCA MEETING", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/mwk-zhcq-fts" },
-    { label: "HCI MEETING", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/azx-brjh-ccv" },
+    { label: "HCI MEETING", icon: Sparkles, bg: "from-emerald-600 to-teal-700", href: "https://meet.google.com/mwk-zhcq-fts" },
+    { label: "BCA MEETING", icon: BellIcon, bg: "from-rose-500 to-pink-600", href: "https://meet.google.com/azx-brjh-ccv" },
     { label: "COACH NARESH", icon: Phone, bg: "from-orange-500 to-red-600", href: "https://meet.google.com/aoq-xcnz-mwx" },
   ];
 
