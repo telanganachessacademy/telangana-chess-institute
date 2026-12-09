@@ -23,7 +23,7 @@ export function Header() {
 
   const navItems: NavItem[] = [
     { name: "HOME", href: "/" },
-    { name: "CLASSROOM", href: "https://app.chesslang.com" },
+    { name: "CLASSROOM", href: "https://tcaonline.telanganachessacademy.com" },
     { name: "EVENTS", href: "https://www.telanganachessacademy.com/events" },
     { name: "COURSE", href: "/courses" },
     { name: "OUR COACHES", href: "/coaches" },
