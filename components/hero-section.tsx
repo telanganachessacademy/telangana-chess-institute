@@ -69,7 +69,7 @@ export function HeroSection() {
                 </Link>
               </Button>
               <Button asChild size="lg" className="w-full bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold px-6 h-16 rounded-2xl text-base sm:text-lg shadow-xl shadow-red-200/40 transition-all hover:scale-105 active:scale-95 border-0 justify-center">
-                <Link href="https://svc-ui-7.netlify.app/app" target="_blank" className="flex items-center justify-center text-center">
+                <Link href="https://tcsonline.telanganachessschool.com" target="_blank" className="flex items-center justify-center text-center">
                   <Users className="w-6 h-6 mr-2 shrink-0" /> <span>ONLINE COACHING</span>
                 </Link>
               </Button>
