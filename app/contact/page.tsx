@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import emailjs from "@emailjs/browser"; // Make sure to run: npm install @emailjs/browser
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -52,48 +51,31 @@ export default function ContactPage() {
     setFormData((prev) => ({ ...prev, [field]: value }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSending(true);
 
-    // FIXED CREDENTIALS
-    const SERVICE_ID = "service_277ip99"; 
-    const TEMPLATE_ID = "template_s9g6lti";
-    const PUBLIC_KEY = "TSfE8gYMWCMjb7G4h";
+    const whatsappMessage = [
+      `New contact form inquiry - Telangana Chess Institute`,
+      "",
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone}`,
+      `Inquiry Type: ${formData.inquiryType}`,
+      `Subject: ${formData.subject}`,
+      "",
+      "Message:",
+      formData.message,
+    ].join("\n");
 
-    // PROTECTING YOUR FIXED STRUCTURE:
-    // Bundling site identity into the message to keep templates consistent
-    const customizedMessage = `
-SOURCE: Telangana Chess Institute
-INQUIRY TYPE: ${formData.inquiryType}
-------------------------------------------
-MESSAGE:
-${formData.message}
-    `;
+    window.open(
+      `https://wa.me/919864646481?text=${encodeURIComponent(whatsappMessage)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
 
-    const templateParams = {
-      from_name: formData.name,
-      from_email: formData.email,
-      phone: formData.phone,
-      subject: formData.subject || `New Inquiry: ${formData.inquiryType}`,
-      inquiry_type: formData.inquiryType,
-      message: customizedMessage,
-    };
-
-    try {
-      const result = await emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams, PUBLIC_KEY);
-      
-      if (result.status === 200) {
-        setIsSubmitted(true);
-        setFormData({ name: "", email: "", phone: "", subject: "", message: "", inquiryType: "" });
-        setTimeout(() => setIsSubmitted(false), 5000);
-      }
-    } catch (error) {
-      console.error("EmailJS Error:", error);
-      alert("Error sending message. Please check your internet connection and try again.");
-    } finally {
-      setIsSending(false);
-    }
+    setIsSubmitted(true);
+    setFormData({ name: "", email: "", phone: "", subject: "", message: "", inquiryType: "" });
+    setTimeout(() => setIsSubmitted(false), 5000);
   };
 
   return (
@@ -187,10 +169,8 @@ ${formData.message}
                   <div className="w-24 h-24 bg-emerald-50 rounded-full flex items-center justify-center mb-6 border border-emerald-200 shadow-lg shadow-emerald-100/50">
                     <CheckCircle className="w-12 h-12 text-emerald-600" />
                   </div>
-                  <h3 className="text-3xl font-black text-slate-900 mb-2 uppercase tracking-tight italic">Message Delivered</h3>
-                  <p className="text-slate-500 max-w-xs mx-auto font-medium">
-                    Thank you for reaching out. An institute representative will be in touch shortly.
-                  </p>
+                  <h3 className="text-3xl font-black text-slate-900 mb-2 uppercase tracking-tight italic">Opening WhatsApp!</h3>
+                  <p className="text-slate-500 max-w-xs mx-auto font-medium">Your details are ready in WhatsApp — please press send there to complete your inquiry.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
